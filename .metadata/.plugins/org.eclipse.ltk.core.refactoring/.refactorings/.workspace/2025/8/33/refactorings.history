@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;backend-shopstack&apos; to &apos;backend&apos;" description="Rename resource &apos;backend-shopstack&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/backend-shopstack" name="backend" stamp="1754834153584" updateReferences="true"/>
+</session>
